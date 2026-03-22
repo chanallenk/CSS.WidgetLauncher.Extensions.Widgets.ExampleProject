@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <PackageType>Template</PackageType>
+    <PackageId>CSS.WidgetExtension.Template</PackageId>
+    <Version>6.0.0-beta.11</Version>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <IncludeContentInPack>true</IncludeContentInPack>
+    <IncludeSymbols>false</IncludeSymbols>
+    <ContentTargetFolders>content</ContentTargetFolders>
+    <NoBuild>true</NoBuild>
+
+    <Authors>Chan Software Solutions</Authors>
+    <Company>Chan Software Solutions</Company>
+    <Product>Widget Launcher</Product>
+    <Title>CSS Widget Extension Template</Title>
+    <Description>Template for creating widget extensions for Widget Launcher</Description>
+    <Copyright>Copyright © 2026, Chan Software Solutions</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/chanallenk/widgetlauncher.extension</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/chanallenk/widgetlauncher.extension</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>widget;launcher;extension;template;winui;wpf</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include=".template.config\**\*" />
+    <Content Include="src\**\*" 
+             Exclude="src\**\.vs\**;
+                      src\**\bin\**;
+                      src\**\obj\**;
+                      src\**\*.user;
+                      src\**\.DS_Store;
+                      src\**\*.csproj.user;
+                      src\**\AppPackages\**" />
+    <Content Include="LICENSE" />
+    <Content Include="README.md" />
+    <Content Include="GenerateWidgetHelper.ps1" />
+    
+    <Compile Remove="**\*" />
+  </ItemGroup>
+</Project>

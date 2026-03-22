@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Chan Software Solutions",
+  "classifications": [ "Widgets", "Extensions" ],
+  "name": "CSS.WidgetExtension.Template",
+  "identity": "CSS.WidgetExtension.Template",
+  "shortName": "css-widget-ext",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "sourceName": "ExampleProject", 
+  "preferNameDirectory": true
+}

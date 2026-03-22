@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ExampleProject.WinUI (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ExampleProject.WinUI (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

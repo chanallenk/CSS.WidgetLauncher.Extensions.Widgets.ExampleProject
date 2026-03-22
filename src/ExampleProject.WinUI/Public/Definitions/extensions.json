@@ -1,0 +1,21 @@
+{
+  "Widgets": [
+    {
+      "SearchTags": [
+        "Example",
+        "Clock",
+        "Widget"
+      ],
+      "DisplayName": "Example Clock Widget",
+      "GuidIdentifier": "11111111-1111-1111-1111-111111111111",
+      "Version": "6.0.1",
+      "Description": "This is the default description for the Example Project for your new widget extension. Included is a digital clock with 24 hour format",
+      "AssemblyName": "ExampleProject.dll",
+      "MainClass": "ExampleProject.Widgets.Clock.ExampleProjectWidget",
+      "ImagePath": "Assets/WidgetIcons/ExampleProjectIcon.png",
+      "MaximumInstances": 2,
+      "SupportsTransparency": true,
+      "SupportsSkins": true
+    }
+  ]
+}

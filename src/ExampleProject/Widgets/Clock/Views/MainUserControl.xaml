@@ -1,0 +1,23 @@
+﻿<UserControl x:Class="ExampleProject.Widgets.Clock.Views.MainUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:local="clr-namespace:ExampleProject.Widgets.Clock.Views"
+             xmlns:vm="clr-namespace:ExampleProject.Widgets.Clock.ViewModels"
+             xmlns:fui="http://chansoftwaresolutions.com/FluidUI"
+             mc:Ignorable="d"
+             Width="320" Height="180">
+    <Viewbox>
+        <Grid Width="320" Height="180">
+            <fui:FluidBackground Margin="5" CornerRadius="30" DataContext="{Binding}">
+                <TextBlock Text="{Binding CurrentTime}"
+                   VerticalAlignment="Center"
+                   HorizontalAlignment="Center"
+                   FontSize="48"
+                   FontWeight="Bold"
+                   Foreground="{DynamicResource ResourceKey=ItemText}"/>
+            </fui:FluidBackground>
+        </Grid>
+    </Viewbox>
+</UserControl>
