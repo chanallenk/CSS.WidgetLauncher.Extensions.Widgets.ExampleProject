@@ -20,7 +20,7 @@ dotnet new install path\to\CSS.WidgetExtension.Template.6.0.0.nupkg
 
 ```powershell
 # Create a new widget extension project
-dotnet new CSS.Widget.Extension -n MyWidgetExtension
+dotnet new css-widget-ext -n MyWidgetExtension
 
 # Navigate to your new project
 cd MyWidgetExtension
